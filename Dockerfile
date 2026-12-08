@@ -4,7 +4,7 @@
 # a digest cannot. Renovate/Dependabot bumps these digests through PRs, which
 # run every gate again.
 
-FROM rust:1.98.1-bookworm@sha256:93ce27a88655056a51dbdd8f5f2d7ddc071c7b0070fb288a37b5a285fc83971e AS build
+FROM rust:1.100.1-bookworm@sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85 AS build
 WORKDIR /src
 RUN apt-get update \
  && apt-get install -y --no-install-recommends protobuf-compiler cmake clang lld \
